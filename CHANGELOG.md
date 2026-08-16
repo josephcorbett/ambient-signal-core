@@ -8,6 +8,10 @@ Versions in `core/version.json` are independent:
 - `dictionaryVersion` — selection-relevant dictionary contents
 - `algorithmVersion` — PCM → hash → index mapping behavior
 
+## 1.0.1 — 2026-08-16
+
+- Fix `release:check` version-drift detection so it compares the git working tree with `HEAD` instead of a newline-trimmed `git show` (false Algorithm 1.0.0 bump failure).
+
 ## 1.0.0 — 2026-08-16
 
 Initial public release.

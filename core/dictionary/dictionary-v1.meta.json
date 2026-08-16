@@ -5,7 +5,7 @@
   "sha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
   "entriesSha256": "490b9bbfe1aeda56a890e88b991b151fa6c6f72c9299e50f038cd13f8cd4f8e2",
   "algorithmVersion": "1.0.0",
-  "coreVersion": "1.0.0",
+  "coreVersion": "1.0.1",
   "orderingRule": "normalized_alphabetical",
   "idBase": 0,
   "provenance": {

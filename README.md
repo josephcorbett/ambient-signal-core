@@ -38,7 +38,7 @@ Canonical manifest: [`core/version.json`](core/version.json)
 
 | Field | Current | Bump when |
 | --- | --- | --- |
-| `coreVersion` | 1.0.0 | a public core release |
+| `coreVersion` | 1.0.1 | a public core release |
 | `dictionaryVersion` | 1.0.0 | selection-relevant dictionary contents change |
 | `algorithmVersion` | 1.0.0 | PCM → hash → index behavior changes |
 

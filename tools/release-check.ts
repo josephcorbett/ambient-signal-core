@@ -1,6 +1,6 @@
 import { spawnSync } from "node:child_process";
 import { execFileSync } from "node:child_process";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync } from "node:fs";
 import path from "node:path";
 import {
   check,
@@ -36,6 +36,24 @@ function git(args: string[]): string | null {
   }
 }
 
+function gitShow(pathFromRoot: string): string | null {
+  try {
+    return execFileSync("git", ["show", `HEAD:${pathFromRoot}`], {
+      cwd: REPO_ROOT,
+      encoding: "utf8",
+    });
+  } catch {
+    return null;
+  }
+}
+
+function workingTreeChanged(paths: string[]): boolean {
+  const result = spawnSync("git", ["diff", "--quiet", "HEAD", "--", ...paths], {
+    cwd: REPO_ROOT,
+  });
+  return result.status !== 0;
+}
+
 function detectVersionDrift(): CheckResult[] {
   if (!existsSync(path.join(REPO_ROOT, ".git")) || !git(["rev-parse", "--verify", "HEAD"])) {
     return [check("git.history", true, "no HEAD commit yet; skip version-bump drift checks")];
@@ -43,12 +61,8 @@ function detectVersionDrift(): CheckResult[] {
 
   const currentManifest = loadVersionManifest();
   const currentMeta = loadDictionaryMeta();
-  const previousVersionRaw = git(["show", "HEAD:core/version.json"]);
-  const previousMetaRaw = git(["show", "HEAD:core/dictionary/dictionary-v1.meta.json"]);
-  const previousSelectRaw = git(["show", "HEAD:core/src/select.ts"]);
-  const previousVectorsRaw = git(["show", "HEAD:core/vectors/test-vectors.json"]);
-  const currentSelect = readFileSync(path.join(REPO_ROOT, "core/src/select.ts"), "utf8");
-  const currentVectors = existsSync(PATHS.vectors) ? readFileSync(PATHS.vectors, "utf8") : "";
+  const previousVersionRaw = gitShow("core/version.json");
+  const previousMetaRaw = gitShow("core/dictionary/dictionary-v1.meta.json");
 
   const results: CheckResult[] = [];
 
@@ -72,9 +86,12 @@ function detectVersionDrift(): CheckResult[] {
 
   if (previousVersionRaw) {
     const previousManifest = JSON.parse(previousVersionRaw) as { algorithmVersion: string };
-    const algorithmSourcesChanged =
-      (previousSelectRaw !== null && previousSelectRaw !== currentSelect) ||
-      (previousVectorsRaw !== null && previousVectorsRaw !== currentVectors);
+    const algorithmSourcesChanged = workingTreeChanged([
+      "core/src/select.ts",
+      "core/src/hash.ts",
+      "core/src/constants.ts",
+      "core/vectors/test-vectors.json",
+    ]);
     const bumped = previousManifest.algorithmVersion !== currentManifest.algorithmVersion;
     results.push(
       check(
