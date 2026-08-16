@@ -1,0 +1,45 @@
+{
+  "name": "Ambient Signal English-US Dictionary",
+  "version": "1.1.0",
+  "generatedAt": "2026-08-17T00:00:00+00:00",
+  "dictionarySha256": "cc754b334ee510a13a7c06182377a92de0be336657dd979e5ce8f9b101e12c70",
+  "entriesSha256": "464a57a9aded103042df71af9c8286776044a799a1e66d1c54466acdbddc35be",
+  "previousDictionaryVersion": "1.0.0",
+  "previousEntryCount": 93096,
+  "previousDictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+  "finalEntryCount": 93111,
+  "orderingRule": "normalized_alphabetical",
+  "algorithmVersion": "1.0.0",
+  "coreVersion": "1.0.2",
+  "vulgarSupplement": {
+    "path": "core/dictionary/supplements/vulgar-v1.txt",
+    "acceptedCount": 102,
+    "retaggedExistingCount": 87,
+    "newEntryCount": 15,
+    "entriesTaggedVulgar": 102,
+    "rejectedCandidateCount": 465,
+    "rejectedCountsByReason": {
+      "other_documented_reason": 78,
+      "pornographic_primary_use": 260,
+      "slur": 71,
+      "targeted_hate": 56
+    },
+    "reviewArtifacts": [
+      "audit/dictionary-1.1.0/review/vulgar-accepted.json",
+      "audit/dictionary-1.1.0/review/vulgar-rejected.json"
+    ]
+  },
+  "candidateSources": {
+    "ldnoobw": {
+      "repository": "https://github.com/cesine/LDNOOBW",
+      "commit": "5faf2ba42d7b1c0977169ec3611df25a3c08eb13",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+    },
+    "profanity_list": {
+      "repository": "https://github.com/dsojevic/profanity-list",
+      "commit": "c27924319aa9bd6f917e3782b4f4b6604a50b652",
+      "license": "Copyright (c) 2021 David Sojevic (see repository LICENSE)"
+    }
+  },
+  "primarySourcesUnchangedFrom": "Dictionary 1.0.0"
+}

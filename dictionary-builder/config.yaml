@@ -1,13 +1,20 @@
 dictionary:
   name: Ambient Signal English-US Dictionary
-  version: "1.0.0"
+  version: "1.1.0"
   candidate: canonical-v1
 
 output:
   dictionary: core/dictionary/dictionary-v1.json
-  report_json: audit/dictionary-1.0.0/build-report.json
-  report_md: audit/dictionary-1.0.0/build-report.md
-  review_dir: audit/dictionary-1.0.0/review
+  report_json: audit/dictionary-1.1.0/build-report.json
+  report_md: audit/dictionary-1.1.0/build-report.md
+  review_dir: audit/dictionary-1.1.0/review
+
+vulgar_supplement:
+  path: core/dictionary/supplements/vulgar-v1.txt
+  baseline_dictionary: audit/candidate-2/dictionary-candidate-2.json
+  review_artifacts:
+    - audit/dictionary-1.1.0/review/vulgar-accepted.json
+    - audit/dictionary-1.1.0/review/vulgar-rejected.json
 
 scowl:
   repository: https://github.com/en-wl/wordlist

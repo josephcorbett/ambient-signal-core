@@ -8,6 +8,11 @@ Versions in `core/version.json` are independent:
 - `dictionaryVersion` — selection-relevant dictionary contents
 - `algorithmVersion` — PCM → hash → index mapping behavior
 
+## 1.0.2 — 2026-08-17
+
+- Dictionary 1.1.0: curated contemporary US-English vulgar supplement (`core/dictionary/supplements/vulgar-v1.txt`), new `vulgar` category metadata on 102 entries (87 retagged, 15 new words). Algorithm 1.0.0 unchanged.
+- Audit report: `audit/dictionary-1.1.0/build-report.md`
+
 ## 1.0.1 — 2026-08-16
 
 - Fix `release:check` version-drift detection so it compares the git working tree with `HEAD` instead of a newline-trimmed `git show` (false Algorithm 1.0.0 bump failure).

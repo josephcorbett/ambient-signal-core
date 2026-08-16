@@ -1,0 +1,2351 @@
+{
+  "dictionaryVersion": "1.1.0",
+  "sourcePins": {
+    "ldnoobw": {
+      "repository": "https://github.com/cesine/LDNOOBW",
+      "commit": "5faf2ba42d7b1c0977169ec3611df25a3c08eb13",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "path": "en"
+    },
+    "profanity_list": {
+      "repository": "https://github.com/dsojevic/profanity-list",
+      "commit": "c27924319aa9bd6f917e3782b4f4b6604a50b652",
+      "license": "Copyright (c) 2021 David Sojevic (see repository LICENSE)",
+      "path": "en.json"
+    }
+  },
+  "rejectedCandidateCount": 465,
+  "rejectedCountsByReason": {
+    "other_documented_reason": 78,
+    "pornographic_primary_use": 260,
+    "slur": 71,
+    "targeted_hate": 56
+  },
+  "entries": [
+    {
+      "value": "acrotomophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "acrotomophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "algophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "algophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "anal",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "anilingus",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "anus",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "apotemnophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "apotemnophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "arse",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "assmunch",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "autoerotic",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "babeland",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ballcuzi",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ballgag",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bangbros",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bangbus",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bareback",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "barenaked",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "bastardo",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "bastinado",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "battyboi",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "battyboy",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "bbw",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "bdsm",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "beaner",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "beaners",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "beanflicker",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "beastiality",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "beestiality",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bellesa",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bestiality",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bicon",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "bimbos",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "birdlock",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "blowjob",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bluewaffle",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "blumpkin",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bondage",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "boner",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bonesmuggler",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "breasts",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "brownpiper",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "buddhahead",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "bufter",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "bufty",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "bukkake",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bulldyke",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "bumboy",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "bumchum",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "bumdriller",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "bumrider",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "bumrobber",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "busty",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "butt",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "buttboy",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "buttcheeks",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "buttrider",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "buttrobber",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "cameljockey",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "cameljockies",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "camgirl",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "camslut",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "camwhore",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "carpetmuncher",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "chinaman",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "chinamen",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "chink",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "chinks",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "chinky",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "cholerophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cholerophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cialis",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "circlejerk",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cishet",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "cissie",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "cissy",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "claustrophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "claustrophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "clit",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "clitoris",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "coimetrophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "coimetrophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "collared",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "collaring",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "coon",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "coons",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "coprolagnia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "coprophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "coprophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cornhole",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "creampie",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cum",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cumming",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cumshot",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cumshots",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cunnilingus",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cuntboy",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "currymuncher",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "darkey",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "darkie",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "darkies",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "darky",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "daterape",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ddlg",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "deepthroat",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dendrophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dendrophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dickgirl",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "dildo",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dildos",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dingleberries",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "dingleberry",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "dipsea",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dishabiliophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dishabiliophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "doggiestyle",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "doggystyle",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dogshit",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "dolcett",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "domination",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dominatrix",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "domme",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dommes",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dooncoon",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "dvda",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "dyke",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "dystychiphile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "dystychiphilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ecchi",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "edgeplay",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ejaculate",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ejaculated",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ejaculating",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ejaculation",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "electroplay",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "emetophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "emetophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "enby",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "erotic",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "erotism",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "escort",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "eunuch",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "eyetie",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "fag",
+      "reason": "slur",
+      "detail": "targeted hate epithet present in dictionary sources"
+    },
+    {
+      "value": "fagbomb",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "faggot",
+      "reason": "slur",
+      "detail": "targeted hate epithet present in dictionary sources"
+    },
+    {
+      "value": "fagot",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "fecal",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "felch",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "felching",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fellating",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fellatio",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "feltch",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "femdom",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "figging",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fingerbang",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fingerbanging",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fingered",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fingering",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "finocchio",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "finoccio",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "finochio",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "fisted",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fisting",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "footjob",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "frogeater",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "frolicme",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "frottage",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "frotting",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fuckin",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "fucktard",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "fucktards",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "fuckwads",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "fuckwhit",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "fuckwits",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "fudgepacker",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "futanari",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "gangbang",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "gaysian",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "genitals",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "genitorture",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "gerontophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "gerontophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "goatcx",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "goatse",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "gokkun",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "golliwog",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "gollywog",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "goodpoop",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "gook",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "gookie",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "gooks",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "gooky",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "goregasm",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "greaseball",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "grope",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "guro",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "gymbunny",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "hadji",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "haji",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "handjob",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "hardcore",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "heimie",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "hentai",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "hermie",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "hippophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "hippophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "homoerotic",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "honkey",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "honkeys",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "honkies",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "honky",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "hooker",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "horny",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "humping",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "hymie",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "incest",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "intercourse",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "jailbait",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "jap",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "jerkmate",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "jigaboo",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "jiggaboo",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "jiggerboo",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "jizz",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "juggs",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "junglebunny",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "kike",
+      "reason": "slur",
+      "detail": "targeted hate epithet present in dictionary sources"
+    },
+    {
+      "value": "kinbaku",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "kinkster",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "kinky",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "kittypuncher",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "knobbing",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "kraut",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "krauts",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "kunts",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "kynophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "kynophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ladyboy",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "lemonparty",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "lesbo",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "leso",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "lezzie",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "lezzies",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "literotica",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "livesex",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "lolita",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "lovemaking",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "masterbate",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "masturbate",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "masturbating",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "masturbation",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "mdlb",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "meatspin",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "menophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "menophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "milf",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "mong",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "mrhands",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "muffdiver",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "muffdiving",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "mvtube",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nambla",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nawashi",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "necrophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "necrophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "negro",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "neonazi",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "nigga",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "nigger",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "nignog",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "nimpho",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nimphomania",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nimphomaniac",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nipple",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nipples",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nsfw",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "nude",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nudity",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nutten",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nympho",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nymphomania",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nymphomaniac",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "octopussy",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "oklahomo",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "omorashi",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "onlyfans",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "orgasm",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "orgasmic",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "orgasms",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "orgy",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "paedobear",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "paedophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "paedophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "painslut",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "paki",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "pansy",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "panties",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "panty",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "parthenophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "parthenophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pedobear",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pedophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pedophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pegging",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "penis",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "peterpuffer",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "petrolsniffer",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "phagophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "phagophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pikey",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "pikeys",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "pisspig",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "playboy",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pnigerophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pnigerophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pnigophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pnigophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "poinephile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "poinephilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ponyboy",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ponygirl",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ponyplay",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "poof",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "poon",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "poontang",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "poopchute",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "porn",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pornhub",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "porno",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pornographic",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pornography",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pornos",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "proctophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "proctophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pthc",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "pubes",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "punany",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pussypuncher",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "queaf",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "queef",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "quim",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "raghead",
+      "reason": "other_documented_reason",
+      "detail": "religious profanity tag; not in curated vulgar supplement"
+    },
+    {
+      "value": "ragheads",
+      "reason": "other_documented_reason",
+      "detail": "religious profanity tag; not in curated vulgar supplement"
+    },
+    {
+      "value": "rape",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "raping",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "rapist",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "rectum",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "retard",
+      "reason": "slur",
+      "detail": "targeted hate epithet present in dictionary sources"
+    },
+    {
+      "value": "retarded",
+      "reason": "slur",
+      "detail": "targeted hate epithet present in dictionary sources"
+    },
+    {
+      "value": "rhabdophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "rhabdophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "rhypophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "rhypophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "rimjob",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "rimming",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ringraider",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "sadism",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "santorum",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "scat",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "scatophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "scatophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "schlong",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "scissoring",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "semen",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "seplophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "seplophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sex",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sexcam",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "sexo",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "sexual",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "sexuality",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "sexually",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "sexy",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "sheepshagger",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "shemale",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "shibari",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "shitblimp",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "shlong",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "shota",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "shrimping",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sissy",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "skeet",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "slanteye",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "smut",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "snatch",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "snowballing",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sodomise",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sodomist",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sodomize",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sodomy",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "spastic",
+      "reason": "slur",
+      "detail": "targeted hate epithet present in dictionary sources"
+    },
+    {
+      "value": "spearchucker",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "spic",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "spick",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "spicks",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "spics",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "splooge",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "spooge",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "spunk",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "strapon",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "strappado",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "suastika",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "svastika",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "swastika",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "swinger",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "taphephile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "taphephilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "tgirl",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "thanatophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "thanatophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "threesome",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "throating",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "thumbzilla",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "topless",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "towelhead",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "trannie",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "tranny",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "transbian",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "traumatophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "traumatophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "tribadism",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "tribbing",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "tubgirl",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "tushy",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "twink",
+      "reason": "targeted_hate",
+      "detail": "profanity-list lgbtq slur tag"
+    },
+    {
+      "value": "twinkie",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "undressing",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "upskirt",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "urophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "urophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "vagina",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "viagra",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "vibrator",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "vorarephile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "vorarephilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "voyeur",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "voyeurweb",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "voyuer",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "vulva",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "wetback",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "whigger",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "whitepower",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "wigga",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "wigger",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "wiitwd",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "wog",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "wogs",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "wolfbagging",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "worldsex",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "xhamster",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "xnxx",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "xtube",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "xvideos",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "xx",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "xxx",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "xyrophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "xyrophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "yaoi",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "yiffy",
+      "reason": "other_documented_reason",
+      "detail": "not selected in manual vulgar supplement review"
+    },
+    {
+      "value": "zipperhead",
+      "reason": "slur",
+      "detail": "profanity-list racial tag"
+    },
+    {
+      "value": "zippocat",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "zoophile",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "zoophilia",
+      "reason": "pornographic_primary_use",
+      "detail": "profanity-list sexual or shock tag"
+    }
+  ]
+}

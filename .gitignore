@@ -24,6 +24,7 @@ sources/wordlist/
 sources/wordlist
 sources/ssa
 sources/census
+sources/vulgar-review/
 
 # Local Python env
 .venv/

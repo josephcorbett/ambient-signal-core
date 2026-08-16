@@ -85,6 +85,26 @@ def write_json(path: Path, payload: Any) -> None:
         handle.write("\n")
 
 
+def load_vulgar_supplement(config: dict[str, Any]) -> list[str]:
+    supplement = config.get("vulgar_supplement")
+    if not supplement:
+        return []
+    path = ROOT / supplement["path"]
+    if not path.exists():
+        raise FileNotFoundError(f"vulgar supplement not found: {path}")
+    words: list[str] = []
+    seen: set[str] = set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        word = line.strip().lower()
+        if not word or word.startswith("#"):
+            continue
+        if word in seen:
+            raise ValueError(f"duplicate vulgar supplement entry: {word}")
+        seen.add(word)
+        words.append(word)
+    return sorted(words)
+
+
 def build_dictionary(config: dict[str, Any]) -> dict[str, Any]:
     sources_dir = ROOT / "sources"
     wordlist_dir = sources_dir / "wordlist"
@@ -186,6 +206,18 @@ def build_dictionary(config: dict[str, Any]) -> dict[str, Any]:
     add_values(first_names, "first_name")
     add_values(surnames, "surname")
 
+    vulgar_words = load_vulgar_supplement(config)
+    vulgar_retagged = 0
+    vulgar_added = 0
+    for word in vulgar_words:
+        if word in entries:
+            if "vulgar" not in entries[word].categories:
+                entries[word].categories.add("vulgar")
+                vulgar_retagged += 1
+        else:
+            entries[word] = DictionaryEntry(value=word, categories={"vulgar", "word"})
+            vulgar_added += 1
+
     ordered_values = sorted(entries.keys())
     final_entries = [entries[value].to_json(index) for index, value in enumerate(ordered_values)]
 
@@ -228,7 +260,26 @@ def build_dictionary(config: dict[str, Any]) -> dict[str, Any]:
                         "topByRank": config["surnames"]["count"],
                     },
                 },
-            ],
+            ]
+            + (
+                [
+                    {
+                        "id": "vulgar-supplement-v1",
+                        "name": "Curated contemporary US-English vulgar supplement",
+                        "path": config["vulgar_supplement"]["path"],
+                        "license": "MIT (Ambient Signal Core curated list)",
+                        "reviewArtifacts": config["vulgar_supplement"].get(
+                            "review_artifacts",
+                            [
+                                "audit/dictionary-1.1.0/review/vulgar-accepted.json",
+                                "audit/dictionary-1.1.0/review/vulgar-rejected.json",
+                            ],
+                        ),
+                    }
+                ]
+                if config.get("vulgar_supplement")
+                else []
+            ),
         },
         "entries": final_entries,
     }
@@ -318,6 +369,13 @@ def build_dictionary(config: dict[str, Any]) -> dict[str, Any]:
             "surnameSkippedDuringSelection": surname_meta.get("skipped_as_offensive_slur", 0),
         },
         "duplicatesMerged": duplicates_merged,
+        "vulgarSupplement": {
+            "path": config.get("vulgar_supplement", {}).get("path"),
+            "acceptedCount": len(vulgar_words),
+            "retaggedExistingCount": vulgar_retagged,
+            "newEntryCount": vulgar_added,
+            "entriesTaggedVulgar": len(vulgar_words),
+        },
         "entriesByCategory": dict(sorted(category_counts.items())),
         "multiCategoryEntryCount": len(multi_category_entries),
         "englishWordFilters": config["english_word_filters"],

@@ -1,0 +1,752 @@
+{
+  "dictionaryVersion": "1.1.0",
+  "supplementPath": "core/dictionary/supplements/vulgar-v1.txt",
+  "sourcePins": {
+    "ldnoobw": {
+      "repository": "https://github.com/cesine/LDNOOBW",
+      "commit": "5faf2ba42d7b1c0977169ec3611df25a3c08eb13",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "path": "en"
+    },
+    "profanity_list": {
+      "repository": "https://github.com/dsojevic/profanity-list",
+      "commit": "c27924319aa9bd6f917e3782b4f4b6604a50b652",
+      "license": "Copyright (c) 2021 David Sojevic (see repository LICENSE)",
+      "path": "en.json"
+    }
+  },
+  "acceptedCount": 102,
+  "retaggedExistingCount": 87,
+  "newEntryCount": 15,
+  "entries": [
+    {
+      "value": "apeshit",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "arsehole",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "ass",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "asses",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "asshat",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "asshole",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "asswipe",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "badass",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bastard",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bellend",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "bitch",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bitched",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bitches",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bitching",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bitchy",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bloody",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bollocks",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "boob",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "boobs",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bugger",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bullshit",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "bunghole",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "butthole",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "clusterfuck",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "cock",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "cocks",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "crap",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "crappier",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "crappy",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "crud",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "cunt",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "cunts",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "dammit",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "damn",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "damned",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "dick",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "dickhead",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "dipshit",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "douche",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "douchebag",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "dumbass",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fart",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "farted",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "farting",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "frig",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "frigging",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fuck",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fucked",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fucker",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fuckers",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fuckface",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "fuckhead",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fuckheads",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fucking",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fucks",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "fuckup",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "fuckwad",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "fuckwit",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "goddamn",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "goddamned",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "hell",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "horseshit",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "jackass",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "knob",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "knobhead",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "motherfucker",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "pee",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "piss",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "pissed",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "pisser",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "pissers",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "pisses",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "pissing",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "poop",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "prick",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "pussy",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "screw",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "screwed",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "screwing",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "scumbag",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "shit",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "shite",
+      "action": "add",
+      "categories": [
+        "vulgar",
+        "word"
+      ]
+    },
+    {
+      "value": "shithead",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "shitload",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "shitty",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "slut",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "sod",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "sodding",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "sonofabitch",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "suck",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "sucking",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "sucks",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "tit",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "tits",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "titties",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "titty",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "tosser",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "turd",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "twat",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "wank",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "wanker",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    },
+    {
+      "value": "whore",
+      "action": "retag",
+      "categoriesAdded": [
+        "vulgar"
+      ]
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "name": "Ambient Signal English-US Dictionary",
-  "dictionaryVersion": "1.0.0",
-  "entryCount": 93096,
-  "sha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
-  "entriesSha256": "490b9bbfe1aeda56a890e88b991b151fa6c6f72c9299e50f038cd13f8cd4f8e2",
+  "dictionaryVersion": "1.1.0",
+  "entryCount": 93111,
+  "sha256": "cc754b334ee510a13a7c06182377a92de0be336657dd979e5ce8f9b101e12c70",
+  "entriesSha256": "464a57a9aded103042df71af9c8286776044a799a1e66d1c54466acdbddc35be",
   "algorithmVersion": "1.0.0",
-  "coreVersion": "1.0.1",
+  "coreVersion": "1.0.2",
   "orderingRule": "normalized_alphabetical",
   "idBase": 0,
   "provenance": {
@@ -14,6 +14,10 @@
     "candidateSha256": "d6422b964291d6ac2d6b5e23f166b254f489b9001a2a5e9fb430f2fc1e5999f9",
     "candidateVersionField": "2.0.0-candidate",
     "canonicalization": "metadata.version updated from 2.0.0-candidate to 1.0.0; entries unchanged",
-    "scowlMaxSize": 60
+    "scowlMaxSize": 60,
+    "previousDictionaryVersion": "1.0.0",
+    "previousEntryCount": 93096,
+    "previousSha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+    "vulgarSupplement": "core/dictionary/supplements/vulgar-v1.txt"
   }
 }

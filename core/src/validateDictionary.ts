@@ -1,6 +1,6 @@
 import type { Dictionary, DictionaryEntry } from "./types.js";
 
-export const ALLOWED_CATEGORIES = ["first_name", "surname", "word"] as const;
+export const ALLOWED_CATEGORIES = ["first_name", "surname", "vulgar", "word"] as const;
 
 export interface DictionaryValidationIssue {
   code: string;
