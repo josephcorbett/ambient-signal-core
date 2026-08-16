@@ -18,6 +18,7 @@ export {
 } from "./hash.js";
 export {
   ALLOWED_CATEGORIES,
+  ALLOWED_DISPLAY_SENSITIVITY,
   validateDictionaryStructure,
 } from "./validateDictionary.js";
 export type {

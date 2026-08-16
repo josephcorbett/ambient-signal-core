@@ -30,7 +30,9 @@ Historical or human-review material. Not selection-relevant.
 - `audit/candidate-1/`
 - `audit/candidate-2/`
 - `audit/candidate-1-vs-2.md`
-- `audit/dictionary-1.0.0/` build reports and review samples (if regenerated)
+- `audit/dictionary-1.0.0/` build reports and review samples (Dictionary 1.0.0)
+- `audit/dictionary-1.1.0/` build reports and vulgar review artifacts (Dictionary 1.1.0)
+- `core/dictionary/supplements/vulgar-v1.txt` (curated accepted vulgar supplement for Dictionary 1.1.0)
 
 Build reports may contain `generatedAt` timestamps.
 

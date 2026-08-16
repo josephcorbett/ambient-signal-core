@@ -1,6 +1,6 @@
 {
   "name": "ambient-signal-core",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": false,
   "type": "module",
   "description": "Public deterministic core for Ambient Signal: dictionary, selection algorithm, and validation.",
@@ -28,12 +28,14 @@
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "tsx --test core/tests/select.test.ts core/tests/dictionary.test.ts core/tests/vectors.test.ts",
+    "test": "tsx --test core/tests/select.test.ts core/tests/dictionary.test.ts core/tests/vectors.test.ts core/tests/docs-sync.test.ts",
     "validate": "tsx tools/validate.ts",
     "dictionary:build": "python3 dictionary-builder/build_dictionary.py --config dictionary-builder/config.yaml",
     "dictionary:verify": "tsx tools/verify-dictionary.ts",
     "core:verify": "tsx tools/core-verify.ts",
     "release:check": "tsx tools/release-check.ts",
+    "docs:sync": "tsx tools/docs-sync.ts",
+    "docs:check": "tsx tools/docs-check.ts",
     "vectors:generate": "tsx tools/generate-vectors.ts",
     "version:core": "tsx tools/version.ts core",
     "version:dictionary": "tsx tools/version.ts dictionary",

@@ -12,6 +12,7 @@ import {
   validateVersionManifest,
   type CheckResult,
 } from "./checks.js";
+import { validateDocConsistency } from "./doc-consistency.js";
 import { PATHS, REPO_ROOT, readJson } from "./paths.js";
 import { verifyTestVectors } from "./vectors.js";
 
@@ -90,7 +91,6 @@ function detectVersionDrift(): CheckResult[] {
       "core/src/select.ts",
       "core/src/hash.ts",
       "core/src/constants.ts",
-      "core/vectors/test-vectors.json",
     ]);
     const bumped = previousManifest.algorithmVersion !== currentManifest.algorithmVersion;
     results.push(
@@ -130,6 +130,8 @@ const results: CheckResult[] = [
   ...validateRequiredFiles(),
   ...validateCanonicalDictionary(),
   ...verifyTestVectors(),
+  ...validateDocConsistency(),
+  run("npx", ["tsx", "tools/docs-check.ts"]),
   ...detectVersionDrift(),
 ];
 

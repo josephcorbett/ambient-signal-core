@@ -1,0 +1,2971 @@
+{
+  "dictionaryVersion": "1.2.0",
+  "sourcePins": {
+    "ldnoobw": {
+      "repository": "https://github.com/cesine/LDNOOBW",
+      "commit": "5faf2ba42d7b1c0977169ec3611df25a3c08eb13",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "path": "en"
+    },
+    "profanity_list": {
+      "repository": "https://github.com/dsojevic/profanity-list",
+      "commit": "c27924319aa9bd6f917e3782b4f4b6604a50b652",
+      "license": "Copyright (c) 2021 David Sojevic (see repository LICENSE)",
+      "path": "en.json"
+    }
+  },
+  "rejectedCandidateCount": 333,
+  "ambiguousInDictionaryCount": 15,
+  "entries": [
+    {
+      "value": "acrotomophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "acrotomophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "algophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "algophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "apotemnophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "apotemnophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "arse",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "assmunch",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "autoerotic",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "babeland",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "ballcuzi",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "ballgag",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "bangbros",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "bangbus",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "barenaked",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "bastardo",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "bastinado",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "battyboi",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "battyboy",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "bbw",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "bdsm",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "beaner",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "beaners",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "beanflicker",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "beastiality",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "beestiality",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "bellesa",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "bicon",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "birdlock",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "bluewaffle",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:shock"
+      ]
+    },
+    {
+      "value": "blumpkin",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "bonesmuggler",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "brownpiper",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "buddhahead",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "bufter",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "bufty",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "bukkake",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "bulldyke",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "bumboy",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "bumchum",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "bumdriller",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "bumrider",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "bumrobber",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "buttboy",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "buttcheeks",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "buttrider",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "buttrobber",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "cameljockey",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "cameljockies",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "camgirl",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "camslut",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "camwhore",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "carpetmuncher",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "chinaman",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "chinamen",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "chinky",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "cholerophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "cholerophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "cialis",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "circlejerk",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "cishet",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "cissie",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "cissy",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "claustrophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "claustrophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "coimetrophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "coimetrophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "coon",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "coons",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "coprolagnia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "coprophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "coprophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "cornhole",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "creampie",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "cumshot",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "cumshots",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "cuntboy",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "currymuncher",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "darkey",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "darky",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "daterape",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "ddlg",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "deepthroat",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "dendrophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "dendrophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "dickgirl",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "dingleberries",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:general"
+      ]
+    },
+    {
+      "value": "dingleberry",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:general"
+      ]
+    },
+    {
+      "value": "dipsea",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "dishabiliophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "dishabiliophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "doggiestyle",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "doggystyle",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "dogshit",
+      "reason": "not_in_dictionary",
+      "detail": "candidate not present in canonical dictionary",
+      "sources": [
+        "profanity_list:general"
+      ]
+    },
+    {
+      "value": "dolcett",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "domme",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "dommes",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "dooncoon",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "dvda",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "dystychiphile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "dystychiphilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "ecchi",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "edgeplay",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "electroplay",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "emetophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "emetophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "enby",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "erotism",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "eyetie",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "fagbomb",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "felch",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "felching",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "fellating",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "feltch",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "femdom",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "figging",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "fingerbang",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "fingerbanging",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "finocchio",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "finoccio",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "finochio",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "fisted",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "fisting",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "footjob",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "frogeater",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "frolicme",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "frottage",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "frotting",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "fuckin",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "fucktard",
+      "reason": "not_in_dictionary",
+      "detail": "candidate not present in canonical dictionary",
+      "sources": [
+        "profanity_list:general"
+      ]
+    },
+    {
+      "value": "fucktards",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:general"
+      ]
+    },
+    {
+      "value": "fuckwads",
+      "reason": "not_in_dictionary",
+      "detail": "candidate not present in canonical dictionary",
+      "sources": [
+        "profanity_list:general"
+      ]
+    },
+    {
+      "value": "fuckwhit",
+      "reason": "not_in_dictionary",
+      "detail": "candidate not present in canonical dictionary",
+      "sources": [
+        "profanity_list:general"
+      ]
+    },
+    {
+      "value": "fuckwits",
+      "reason": "not_in_dictionary",
+      "detail": "candidate not present in canonical dictionary",
+      "sources": [
+        "profanity_list:general"
+      ]
+    },
+    {
+      "value": "fudgepacker",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "futanari",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "gangbang",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "gaysian",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "genitorture",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "gerontophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "gerontophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "goatcx",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:shock"
+      ]
+    },
+    {
+      "value": "goatse",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:shock"
+      ]
+    },
+    {
+      "value": "gokkun",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "gollywog",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "goodpoop",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "gookie",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "gooky",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "goregasm",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "greaseball",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "guro",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "gymbunny",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "hadji",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "haji",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "handjob",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "heimie",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "hentai",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "hermie",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "hippophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "hippophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "honkey",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "honkeys",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "hymie",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "jailbait",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "jerkmate",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "jigaboo",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "jiggaboo",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "jiggerboo",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "jizz",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "juggs",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "junglebunny",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "kinbaku",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "kinkster",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "kittypuncher",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "knobbing",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "kraut",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "krauts",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "kunts",
+      "reason": "not_in_dictionary",
+      "detail": "candidate not present in canonical dictionary",
+      "sources": [
+        "profanity_list:general"
+      ]
+    },
+    {
+      "value": "kynophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "kynophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "ladyboy",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "lemonparty",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:shock"
+      ]
+    },
+    {
+      "value": "lesbo",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "leso",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "lezzie",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "lezzies",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "literotica",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "livesex",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "masterbate",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "mdlb",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "meatspin",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:shock"
+      ]
+    },
+    {
+      "value": "menophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "menophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "mong",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "mrhands",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:shock"
+      ]
+    },
+    {
+      "value": "muffdiver",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "muffdiving",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "mvtube",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "nambla",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "nawashi",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "necrophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "neonazi",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "nigga",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "nigger",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "nignog",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "nimpho",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "nimphomania",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "nimphomaniac",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "nsfw",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "nutten",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "octopussy",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "oklahomo",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "omorashi",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "onlyfans",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "paedobear",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "paedophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "paedophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "painslut",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "paki",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "panty",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "parthenophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "parthenophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pedobear",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "peterpuffer",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "petrolsniffer",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "phagophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "phagophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pikey",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "pikeys",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "pisspig",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:lgbtq",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pnigerophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pnigerophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pnigophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pnigophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "poinephile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "poinephilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "ponyboy",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "ponygirl",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "ponyplay",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "poon",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "poontang",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "poopchute",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pornhub",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pornos",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "proctophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "proctophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pthc",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "punany",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "pussypuncher",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "queaf",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "queef",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "quim",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "raghead",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:religious"
+      ]
+    },
+    {
+      "value": "ragheads",
+      "reason": "not_in_dictionary",
+      "detail": "candidate not present in canonical dictionary",
+      "sources": [
+        "profanity_list:religious"
+      ]
+    },
+    {
+      "value": "rhabdophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "rhabdophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "rhypophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "rhypophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "rimjob",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "ringraider",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "santorum",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "scatophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "scatophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "schlong",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "seplophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "seplophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "sexcam",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "sexo",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "sheepshagger",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "shemale",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "shibari",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "shitblimp",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "shlong",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "shota",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "slanteye",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "sodomise",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "sodomist",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "spearchucker",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "spick",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "spicks",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "splooge",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "spooge",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "strapon",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "strappado",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "suastika",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "svastika",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "taphephile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "taphephilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "tgirl",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "thanatophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "thanatophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "throating",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "thumbzilla",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "towelhead",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "trannie",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "tranny",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "transbian",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "traumatophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "traumatophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "tribadism",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "tribbing",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "tubgirl",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:shock"
+      ]
+    },
+    {
+      "value": "tushy",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "twink",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:lgbtq"
+      ]
+    },
+    {
+      "value": "twinkie",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "upskirt",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "urophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "urophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "vorarephile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "vorarephilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "voyeurweb",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "voyuer",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "whigger",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "whitepower",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "wigga",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "wigger",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "wiitwd",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "wolfbagging",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "worldsex",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "xhamster",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "xnxx",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "xtube",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "xvideos",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "xx",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "xxx",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "xyrophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "xyrophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "yaoi",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "yiffy",
+      "reason": "not_in_dictionary",
+      "detail": "vulgar candidate not in canonical dictionary; supplement policy applies separately",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "zipperhead",
+      "reason": "not_in_dictionary",
+      "detail": "slur candidate not added; dictionary policy prohibits expansion",
+      "sources": [
+        "profanity_list:racial"
+      ]
+    },
+    {
+      "value": "zippocat",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:shock"
+      ]
+    },
+    {
+      "value": "zoophile",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "zoophilia",
+      "reason": "not_in_dictionary",
+      "detail": "explicit candidate not in canonical dictionary; classification-only pass",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    }
+  ],
+  "ambiguousInDictionary": [
+    {
+      "value": "bondage",
+      "id": 9034,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "breasts",
+      "id": 9849,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "collared",
+      "id": 15709,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "collaring",
+      "id": 15710,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "domination",
+      "id": 24411,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "escort",
+      "id": 28000,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "eunuch",
+      "id": 28256,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "fecal",
+      "id": 29949,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "hardcore",
+      "id": 36747,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "lovemaking",
+      "id": 48222,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw",
+        "profanity_list:sexual"
+      ]
+    },
+    {
+      "value": "sadism",
+      "id": 71408,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "scat",
+      "id": 72331,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "sexual",
+      "id": 73953,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "sexuality",
+      "id": 73954,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "value": "sexually",
+      "id": 73960,
+      "categories": [
+        "word"
+      ],
+      "reason": "benign_context",
+      "detail": "candidate source match withheld due to strong non-offensive primary sense",
+      "sources": [
+        "ldnoobw"
+      ]
+    }
+  ]
+}

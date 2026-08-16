@@ -8,7 +8,14 @@ Versions in `core/version.json` are independent:
 - `dictionaryVersion` — selection-relevant dictionary contents
 - `algorithmVersion` — PCM → hash → index mapping behavior
 
-## 1.0.2 — 2026-08-17
+## 1.0.3 — 2026-08-16
+
+- Dictionary 1.2.0: presentation-only `displaySensitivity` metadata on 220 existing entries (`vulgar`, `explicit`, `slur`). Selection entry count (93,111), IDs, values, order, and `entriesSha256` unchanged. Algorithm 1.0.0 unchanged.
+- Retains Dictionary 1.1.0 `vulgar` category for backward compatibility; masking consumers should use `displaySensitivity`.
+- Adds `npm run docs:sync` / `npm run docs:check` for generated release documentation blocks.
+- Audit report: `audit/dictionary-1.2.0/display-sensitivity-report.md`
+
+## 1.0.2 — 2026-08-16
 
 - Dictionary 1.1.0: curated contemporary US-English vulgar supplement (`core/dictionary/supplements/vulgar-v1.txt`), new `vulgar` category metadata on 102 entries (87 retagged, 15 new words). Algorithm 1.0.0 unchanged.
 - Audit report: `audit/dictionary-1.1.0/build-report.md`

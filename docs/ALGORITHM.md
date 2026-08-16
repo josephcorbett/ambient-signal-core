@@ -78,7 +78,15 @@ The published `hash` field of a selection result is the lowercase hex encoding o
 
 ## Why not `H mod N` alone
 
-If `2^256` is not divisible by `N`, the residues `0 .. (2^256 % N - 1)` would be slightly more likely under a raw modulo. Rejection sampling removes that bias. For Dictionary 1.0.0, `N = 93096`, so the rejection probability is `(2^256 % N) / 2^256`, which is far below any practical occurrence rate. The procedure is still required for correctness and for other dictionary sizes.
+If `2^256` is not divisible by `N`, the residues `0 .. (2^256 % N - 1)` would be slightly more likely under a raw modulo. Rejection sampling removes that bias. For the current canonical dictionary (Dictionary 1.1.0, `N = 93111`), the rejection probability is `(2^256 % N) / 2^256`, which is far below any practical occurrence rate. The procedure is still required for correctness and for other dictionary sizes.
+
+## Algorithm versus dictionary versions
+
+Algorithm 1.0.0 is independent of `dictionaryVersion`.
+
+- Changing the algorithm (hash, rejection procedure, domain separator, counter encoding) requires bumping `algorithmVersion`.
+- Changing dictionary contents (entries, order, IDs, values) requires bumping `dictionaryVersion` but does **not** change Algorithm 1.0.0 behavior.
+- When `N` changes, the mapping from a fixed PCM byte string to `(dictionaryId, value)` changes even though the procedure is identical.
 
 ## Implementation safety limit
 
@@ -101,7 +109,17 @@ The algorithm must not use:
 
 ## Test vectors
 
-`core/vectors/test-vectors.json` contains fixed PCM inputs (exact bytes or a generation rule) and the required outputs. An independent implementation is compatible with Algorithm 1.0.0 if and only if it reproduces those outputs for Dictionary 1.0.0.
+`core/vectors/test-vectors.json` contains fixed PCM inputs (exact bytes or a generation rule) and the required outputs for the **current canonical dictionary release**.
+
+Each vector file records:
+
+- `algorithmVersion` — must match Algorithm 1.0.0 for these vectors
+- `dictionaryVersion` — the dictionary release the vectors were generated against
+- `dictionarySha256` — SHA-256 of the canonical dictionary file bytes at generation time
+
+When `dictionaryVersion` changes, `N` and therefore expected `dictionaryId` / `value` outputs change for the same PCM input. Regenerate vectors with `npm run vectors:generate` after a dictionary release; do not assume Algorithm 1.0.0 vectors from an older dictionary remain valid.
+
+An independent implementation is compatible with the published vectors if and only if it reproduces every vector output for the dictionary identified by the file's `dictionaryVersion` and `dictionarySha256`.
 
 Run:
 

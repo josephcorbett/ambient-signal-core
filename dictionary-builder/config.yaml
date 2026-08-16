@@ -1,6 +1,6 @@
 dictionary:
   name: Ambient Signal English-US Dictionary
-  version: "1.1.0"
+  version: "1.2.0"
   candidate: canonical-v1
 
 output:

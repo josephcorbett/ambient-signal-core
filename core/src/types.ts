@@ -2,6 +2,8 @@ export interface DictionaryEntry {
   id: number;
   value: string;
   categories: string[];
+  /** Presentation-only metadata; does not affect selection probability. */
+  displaySensitivity?: string[];
 }
 
 export interface DictionarySource {

@@ -30,33 +30,52 @@ It does not interpret the selected entry or claim paranormal causation.
 
 Every unique dictionary entry has equal theoretical selection probability under Algorithm 1.0.0.
 
-Category membership (`word`, `first_name`, `surname`) is metadata only. It does not duplicate entries and does not change probability. There is no frequency weighting and no “spooky word” weighting.
+Category membership (`word`, `first_name`, `surname`, `vulgar`) and `displaySensitivity` (`vulgar`, `explicit`, `slur`) are metadata only. They do not duplicate entries and do not change probability. There is no frequency weighting and no “spooky word” weighting.
 
 ## Versions
 
 Canonical manifest: [`core/version.json`](core/version.json)
 
-| Field | Current | Bump when |
-| --- | --- | --- |
-| `coreVersion` | 1.0.1 | a public core release |
-| `dictionaryVersion` | 1.0.0 | selection-relevant dictionary contents change |
-| `algorithmVersion` | 1.0.0 | PCM → hash → index behavior changes |
+<!-- GENERATED:CURRENT_RELEASE:START -->
+| Field | Value |
+| --- | --- |
+| `coreVersion` | 1.0.3 |
+| `dictionaryVersion` | 1.2.0 |
+| `algorithmVersion` | 1.0.0 |
+| Entry count | 93,111 |
+| Dictionary SHA-256 | `f2334978b74abe0c754cea95fcd200d62179aa6b949d0ea2a4e1579451158dfc` |
+| entriesSha256 | `464a57a9aded103042df71af9c8286776044a799a1e66d1c54466acdbddc35be` |
+| Categories | `first_name`, `surname`, `vulgar`, `word` |
+| displaySensitivity | `explicit`, `slur`, `vulgar` |
+| Canonical dictionary | [`core/dictionary/dictionary-v1.json`](core/dictionary/dictionary-v1.json) |
+<!-- GENERATED:CURRENT_RELEASE:END -->
+
+| Field | Bump when |
+| --- | --- |
+| `coreVersion` | a public core release |
+| `dictionaryVersion` | selection-relevant dictionary contents change, or presentation metadata release |
+| `algorithmVersion` | PCM → hash → index behavior changes |
 
 These versions are independent. See [`docs/VERSIONING.md`](docs/VERSIONING.md).
 
-## Dictionary 1.0.0
+## Dictionary 1.2.0
 
 Canonical file: [`core/dictionary/dictionary-v1.json`](core/dictionary/dictionary-v1.json)
 
 Published metadata: [`core/dictionary/dictionary-v1.meta.json`](core/dictionary/dictionary-v1.meta.json)
 
-Dictionary 1.0.0 is the accepted **Candidate #2** build (SCOWL size 60). Candidate #1 was a development artifact, not a public dictionary release. Provenance: [`audit/DICTIONARY-1.0.0-PROVENANCE.md`](audit/DICTIONARY-1.0.0-PROVENANCE.md).
+Dictionary 1.2.0 adds presentation-only `displaySensitivity` metadata on 220 existing entries (115 `vulgar`, 93 `explicit`, 28 `slur`; some entries carry multiple values). Selection entry count (93,111), IDs, values, alphabetical order, and `entriesSha256` are unchanged from Dictionary 1.1.0. Algorithm 1.0.0 is unchanged.
+
+The `vulgar` category from Dictionary 1.1.0 is retained for backward compatibility. UI masking should use `displaySensitivity`, not category membership alone.
+
+Historical Dictionary 1.1.0 audit: [`audit/dictionary-1.1.0/build-report.md`](audit/dictionary-1.1.0/build-report.md). Dictionary 1.2.0 display-sensitivity audit: [`audit/dictionary-1.2.0/display-sensitivity-report.md`](audit/dictionary-1.2.0/display-sensitivity-report.md).
 
 Sources:
 
 - **SCOWL / ESDB** American English, size 60, pinned commit in `dictionary-builder/config.yaml`
 - **SSA** historical first-name data, union of documented popularity/breadth rules
 - **US Census 2010** surnames, top 5,000 by rank
+- **Vulgar supplement v1** curated US-English profanity/crude language (`core/dictionary/supplements/vulgar-v1.txt`)
 
 Values are lowercase, unique, and ordered alphabetically with contiguous IDs from 0. Categories are merged onto a single slot per unique value.
 
@@ -77,6 +96,8 @@ Simple `hash % N` is not used, because it is biased when `2^256` is not divisibl
 Rejected hashes are re-derived with a documented domain separator, the original PCM digest, and a 32-bit big-endian counter. See [`docs/ALGORITHM.md`](docs/ALGORITHM.md). The reference implementation is [`core/src/select.ts`](core/src/select.ts).
 
 The core depends only on the PCM bytes and the dictionary. It does not depend on React Native or Expo.
+
+Algorithm 1.0.0 behavior is unchanged across dictionary releases. When the dictionary grows or reorders, `N` changes and selection outputs for the same PCM bytes change accordingly.
 
 ## Reproducibility
 
@@ -106,7 +127,7 @@ npm test
 npm run core:verify
 ```
 
-An independent implementation of Algorithm 1.0.0 must reproduce those outputs for Dictionary 1.0.0.
+An independent implementation of Algorithm 1.0.0 must reproduce the published vectors for the dictionary identified in that file (`dictionaryVersion` + `dictionarySha256`). Vectors are regenerated when the canonical dictionary release changes.
 
 ### Rebuild the dictionary
 
@@ -132,18 +153,20 @@ npm run validate
 npm run dictionary:verify
 npm run core:verify
 npm run release:check
+npm run docs:sync
+npm run docs:check
 ```
 
 Optional:
 
 ```bash
 npm run dictionary:build
-npm run version:core -- 1.0.1
-npm run version:dictionary -- 1.1.0
+npm run version:core -- 1.0.3
+npm run version:dictionary -- 1.2.0
 npm run version:algorithm -- 1.1.0
 ```
 
-`release:check` fails on test failure, dictionary hash/metadata mismatch, invalid IDs, duplicate values, failed test vectors, invalid version manifest, missing license/attribution files, or a selection-relevant dictionary/algorithm change without the corresponding version bump.
+`release:check` fails on test failure, dictionary hash/metadata mismatch, invalid IDs, duplicate values, failed test vectors, invalid version manifest, missing license/attribution files, documentation drift versus published versions, or a selection-relevant dictionary/algorithm change without the corresponding version bump.
 
 ## App dependency contract
 

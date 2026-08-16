@@ -1,0 +1,3308 @@
+{
+  "dictionaryVersion": "1.2.0",
+  "sourcePins": {
+    "ldnoobw": {
+      "repository": "https://github.com/cesine/LDNOOBW",
+      "commit": "5faf2ba42d7b1c0977169ec3611df25a3c08eb13",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "path": "en"
+    },
+    "profanity_list": {
+      "repository": "https://github.com/dsojevic/profanity-list",
+      "commit": "c27924319aa9bd6f917e3782b4f4b6604a50b652",
+      "license": "Copyright (c) 2021 David Sojevic (see repository LICENSE)",
+      "path": "en.json"
+    }
+  },
+  "acceptedCount": 220,
+  "countsBySensitivity": {
+    "explicit": 93,
+    "slur": 28,
+    "vulgar": 115
+  },
+  "entries": [
+    {
+      "value": "anal",
+      "id": 2671,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "anilingus",
+      "id": 2943,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "anus",
+      "id": 3404,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "apeshit",
+      "id": 3452,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "arsehole",
+      "id": 4238,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "ass",
+      "id": 4498,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit",
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list sexual or shock tag"
+    },
+    {
+      "value": "asses",
+      "id": 4554,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "asshat",
+      "id": 4570,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "asshole",
+      "id": 4571,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "asswipe",
+      "id": 4646,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "badass",
+      "id": 5686,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "bareback",
+      "id": 6188,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bastard",
+      "id": 6464,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "bellend",
+      "id": 7154,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "bestiality",
+      "id": 7496,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "bimbos",
+      "id": 7848,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "bitch",
+      "id": 8077,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "bitched",
+      "id": 8078,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "bitches",
+      "id": 8079,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "bitching",
+      "id": 8084,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "bitchy",
+      "id": 8085,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "bloody",
+      "id": 8563,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "blowjob",
+      "id": 8622,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "explicit_stem",
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag; explicit stem variant of blowjob"
+    },
+    {
+      "value": "blowjobs",
+      "id": 8623,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "explicit_stem"
+      ],
+      "rationale": "explicit stem variant of blowjob"
+    },
+    {
+      "value": "bollocks",
+      "id": 8976,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "boner",
+      "id": 9052,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "boob",
+      "id": 9101,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "boobs",
+      "id": 9105,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "bugger",
+      "id": 10557,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "bullshit",
+      "id": 10678,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "bunghole",
+      "id": 10755,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "busty",
+      "id": 11037,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "butt",
+      "id": 11057,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw"
+      ],
+      "rationale": "LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "butthole",
+      "id": 11086,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "chink",
+      "id": 13993,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "chinks",
+      "id": 13996,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "clit",
+      "id": 15034,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "clitoris",
+      "id": 15036,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "clusterfuck",
+      "id": 15223,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "cock",
+      "id": 15367,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit",
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cocks",
+      "id": 15406,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "crap",
+      "id": 18755,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "crappier",
+      "id": 18762,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "crappy",
+      "id": 18766,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "crud",
+      "id": 19314,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "cum",
+      "id": 19567,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cumming",
+      "id": 19579,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cunnilingus",
+      "id": 19591,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "cunt",
+      "id": 19597,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "cunts",
+      "id": 19598,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "dammit",
+      "id": 20102,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "damn",
+      "id": 20103,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "damned",
+      "id": 20107,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "darkie",
+      "id": 20270,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "ldnoobw",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "darkies",
+      "id": 20271,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "dick",
+      "id": 22661,
+      "categories": [
+        "first_name",
+        "surname",
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "dickhead",
+      "id": 22671,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "dildo",
+      "id": 22855,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "explicit_stem",
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag; explicit stem variant of dildo"
+    },
+    {
+      "value": "dildos",
+      "id": 22856,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "explicit_stem",
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag; explicit stem variant of dildo"
+    },
+    {
+      "value": "dipshit",
+      "id": 23019,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "dominatrix",
+      "id": 24415,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "douche",
+      "id": 24689,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "douchebag",
+      "id": 24690,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "dumbass",
+      "id": 25390,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "dyke",
+      "id": 25621,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:lgbtq"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list lgbtq tag"
+    },
+    {
+      "value": "ejaculate",
+      "id": 26217,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ejaculated",
+      "id": 26218,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ejaculating",
+      "id": 26220,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "ejaculation",
+      "id": 26221,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "erotic",
+      "id": 27899,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "fag",
+      "id": 29424,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "ldnoobw"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "faggot",
+      "id": 29428,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "ldnoobw"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "fagot",
+      "id": 29431,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:lgbtq"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list lgbtq tag"
+    },
+    {
+      "value": "fart",
+      "id": 29713,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "farted",
+      "id": 29714,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "farting",
+      "id": 29720,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "fellatio",
+      "id": 30052,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fingered",
+      "id": 30566,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "fingering",
+      "id": 30567,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "frig",
+      "id": 32521,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "frigging",
+      "id": 32526,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "fuck",
+      "id": 32738,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "fucked",
+      "id": 32739,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "fucker",
+      "id": 32740,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "fuckers",
+      "id": 32741,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "fuckface",
+      "id": 32742,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "fuckhead",
+      "id": 32743,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "fuckheads",
+      "id": 32744,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "fucking",
+      "id": 32745,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "fucks",
+      "id": 32746,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "fuckup",
+      "id": 32747,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "fuckwad",
+      "id": 32748,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "fuckwit",
+      "id": 32749,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "genitals",
+      "id": 33788,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "goddamn",
+      "id": 34664,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "goddamned",
+      "id": 34665,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "golliwog",
+      "id": 34773,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "gook",
+      "id": 34852,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "gooks",
+      "id": 34853,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "grope",
+      "id": 35599,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "hell",
+      "id": 37543,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "homoerotic",
+      "id": 38552,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "honkies",
+      "id": 38628,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "honky",
+      "id": 38631,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "hooker",
+      "id": 38682,
+      "categories": [
+        "surname",
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "horny",
+      "id": 38785,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "horseshit",
+      "id": 38831,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "humping",
+      "id": 39284,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "incest",
+      "id": 40665,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "intercourse",
+      "id": 42148,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "jackass",
+      "id": 43133,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "jap",
+      "id": 43355,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "profanity_list:racial"
+      ],
+      "rationale": "profanity-list racial tag"
+    },
+    {
+      "value": "kike",
+      "id": 44968,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "ldnoobw"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "kinky",
+      "id": 45100,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "knob",
+      "id": 45289,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "knobhead",
+      "id": 45294,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "lolita",
+      "id": 47919,
+      "categories": [
+        "first_name",
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "masturbate",
+      "id": 50071,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "masturbating",
+      "id": 50074,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "masturbation",
+      "id": 50075,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "milf",
+      "id": 51636,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "motherfucker",
+      "id": 53293,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "necrophilia",
+      "id": 54548,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "negro",
+      "id": 54635,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "ldnoobw",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "nipple",
+      "id": 55190,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nipples",
+      "id": 55191,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nude",
+      "id": 55986,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nudity",
+      "id": 55997,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nympho",
+      "id": 56158,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nymphomania",
+      "id": 56159,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "nymphomaniac",
+      "id": 56160,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "orgasm",
+      "id": 57236,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "explicit_stem",
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag; explicit stem variant of orgasm"
+    },
+    {
+      "value": "orgasmic",
+      "id": 57237,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "orgasms",
+      "id": 57238,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "explicit_stem",
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag; explicit stem variant of orgasm"
+    },
+    {
+      "value": "orgy",
+      "id": 57241,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "pansy",
+      "id": 58883,
+      "categories": [
+        "first_name",
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "profanity_list:lgbtq"
+      ],
+      "rationale": "profanity-list lgbtq tag"
+    },
+    {
+      "value": "panties",
+      "id": 58900,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pedophile",
+      "id": 59885,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pedophilia",
+      "id": 59887,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pee",
+      "id": 59893,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "pegging",
+      "id": 59950,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "penis",
+      "id": 60052,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "piss",
+      "id": 61503,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "pissed",
+      "id": 61505,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "pisser",
+      "id": 61506,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "pissers",
+      "id": 61507,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "pisses",
+      "id": 61508,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "pissing",
+      "id": 61509,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit",
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list sexual or shock tag"
+    },
+    {
+      "value": "playboy",
+      "id": 61818,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "poof",
+      "id": 62520,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "profanity_list:lgbtq"
+      ],
+      "rationale": "profanity-list lgbtq tag; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "poop",
+      "id": 62539,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "porn",
+      "id": 62629,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "porno",
+      "id": 62630,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pornographic",
+      "id": 62633,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pornography",
+      "id": 62635,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "prick",
+      "id": 63780,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "pubes",
+      "id": 64825,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "pussy",
+      "id": 65244,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "rape",
+      "id": 66245,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "raping",
+      "id": 66262,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "rapist",
+      "id": 66263,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "rectum",
+      "id": 67287,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "retard",
+      "id": 69436,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:general"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list general tag"
+    },
+    {
+      "value": "retarded",
+      "id": 69440,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:general"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list general tag"
+    },
+    {
+      "value": "rimming",
+      "id": 70173,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "scissoring",
+      "id": 72588,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "screw",
+      "id": 72812,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "screwed",
+      "id": 72817,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "screwing",
+      "id": 72821,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "scumbag",
+      "id": 72981,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "semen",
+      "id": 73470,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sex",
+      "id": 73924,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sexy",
+      "id": 73961,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "shit",
+      "id": 74540,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "shite",
+      "id": 74541,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "shithead",
+      "id": 74543,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "shitload",
+      "id": 74545,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "shitty",
+      "id": 74551,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "shrimping",
+      "id": 74823,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sissy",
+      "id": 75428,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "profanity_list:lgbtq"
+      ],
+      "rationale": "profanity-list lgbtq tag"
+    },
+    {
+      "value": "skeet",
+      "id": 75511,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "slut",
+      "id": 76180,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "smut",
+      "id": 76368,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "snatch",
+      "id": 76438,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "snowballing",
+      "id": 76601,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sod",
+      "id": 76775,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "sodding",
+      "id": 76781,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:general",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list general tag"
+    },
+    {
+      "value": "sodomize",
+      "id": 76787,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sodomy",
+      "id": 76791,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "sonofabitch",
+      "id": 77043,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "spastic",
+      "id": 77433,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "ldnoobw"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "spic",
+      "id": 77672,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "ldnoobw",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "spics",
+      "id": 77683,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "spunk",
+      "id": 78153,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "suck",
+      "id": 80250,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "sucking",
+      "id": 80256,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "sucks",
+      "id": 80262,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "swastika",
+      "id": 81108,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "profanity_list:racial"
+      ],
+      "rationale": "profanity-list racial tag; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "swinger",
+      "id": 81252,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "threesome",
+      "id": 83319,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "tit",
+      "id": 83858,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "tits",
+      "id": 83897,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit",
+        "vulgar"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; profanity-list sexual or shock tag"
+    },
+    {
+      "value": "titties",
+      "id": 83902,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "titty",
+      "id": 83905,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "topless",
+      "id": 84232,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "tosser",
+      "id": 84359,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "turd",
+      "id": 85807,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "twat",
+      "id": 85948,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "undressing",
+      "id": 87014,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "vagina",
+      "id": 88567,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "viagra",
+      "id": 89228,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "vibrator",
+      "id": 89251,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "profanity_list:sexual_or_shock"
+      ],
+      "rationale": "profanity-list sexual or shock tag"
+    },
+    {
+      "value": "voyeur",
+      "id": 89886,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "vulva",
+      "id": 89927,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "explicit"
+      ],
+      "sources": [
+        "ldnoobw:explicit"
+      ],
+      "rationale": "LDNOOBW sexually explicit candidate"
+    },
+    {
+      "value": "wank",
+      "id": 90191,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "wanker",
+      "id": 90194,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement"
+    },
+    {
+      "value": "wetback",
+      "id": 90930,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur",
+        "vulgar"
+      ],
+      "sources": [
+        "known_slur_list",
+        "ldnoobw",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "whore",
+      "id": 91309,
+      "categories": [
+        "vulgar",
+        "word"
+      ],
+      "displaySensitivity": [
+        "vulgar"
+      ],
+      "sources": [
+        "ldnoobw",
+        "vulgar_supplement_v1"
+      ],
+      "rationale": "existing vulgar category from curated supplement; LDNOOBW general profanity candidate"
+    },
+    {
+      "value": "wog",
+      "id": 91883,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    },
+    {
+      "value": "wogs",
+      "id": 91884,
+      "categories": [
+        "word"
+      ],
+      "displaySensitivity": [
+        "slur"
+      ],
+      "sources": [
+        "known_slur_list",
+        "profanity_list:racial"
+      ],
+      "rationale": "targeted hate epithet in canonical dictionary; profanity-list racial tag"
+    }
+  ]
+}

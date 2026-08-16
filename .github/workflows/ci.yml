@@ -28,3 +28,5 @@ jobs:
         run: npm run core:verify
       - name: Release check
         run: npm run release:check
+      - name: Documentation sync check
+        run: npm run docs:check

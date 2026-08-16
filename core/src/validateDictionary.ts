@@ -2,6 +2,8 @@ import type { Dictionary, DictionaryEntry } from "./types.js";
 
 export const ALLOWED_CATEGORIES = ["first_name", "surname", "vulgar", "word"] as const;
 
+export const ALLOWED_DISPLAY_SENSITIVITY = ["explicit", "slur", "vulgar"] as const;
+
 export interface DictionaryValidationIssue {
   code: string;
   message: string;
@@ -127,6 +129,64 @@ export function validateDictionaryStructure(
             ),
           );
           break;
+        }
+      }
+    }
+
+    if (entry.displaySensitivity !== undefined) {
+      if (!Array.isArray(entry.displaySensitivity) || entry.displaySensitivity.length === 0) {
+        issues.push(
+          issue(
+            "displaySensitivity.empty",
+            `entry ${i} (${entry.value}) displaySensitivity must be a non-empty array when present`,
+          ),
+        );
+      } else {
+        const sensitivitySeen = new Set<string>();
+        for (let s = 0; s < entry.displaySensitivity.length; s += 1) {
+          const value = entry.displaySensitivity[s];
+          if (typeof value !== "string") {
+            issues.push(
+              issue(
+                "displaySensitivity.type",
+                `entry ${i} (${entry.value}) has a non-string displaySensitivity value`,
+              ),
+            );
+            continue;
+          }
+          if (
+            !ALLOWED_DISPLAY_SENSITIVITY.includes(
+              value as (typeof ALLOWED_DISPLAY_SENSITIVITY)[number],
+            )
+          ) {
+            issues.push(
+              issue(
+                "displaySensitivity.unknown",
+                `entry ${i} (${entry.value}) has unknown displaySensitivity "${value}"`,
+              ),
+            );
+          }
+          if (sensitivitySeen.has(value)) {
+            issues.push(
+              issue(
+                "displaySensitivity.duplicate",
+                `entry ${i} (${entry.value}) repeats displaySensitivity "${value}"`,
+              ),
+            );
+          }
+          sensitivitySeen.add(value);
+          if (s > 0) {
+            const prev = entry.displaySensitivity[s - 1];
+            if (typeof prev === "string" && value < prev) {
+              issues.push(
+                issue(
+                  "displaySensitivity.order",
+                  `entry ${i} (${entry.value}) displaySensitivity is not sorted: ${JSON.stringify(entry.displaySensitivity)}`,
+                ),
+              );
+              break;
+            }
+          }
         }
       }
     }

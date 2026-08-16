@@ -4,8 +4,8 @@ Canonical machine-readable manifest: `core/version.json`
 
 ```json
 {
-  "coreVersion": "1.0.0",
-  "dictionaryVersion": "1.0.0",
+  "coreVersion": "1.0.2",
+  "dictionaryVersion": "1.1.0",
   "algorithmVersion": "1.0.0"
 }
 ```
@@ -19,7 +19,7 @@ Semantic version of the public Ambient Signal Core release (`package.json` `vers
 Bump when publishing a new core package/release. A documentation-only change may bump `coreVersion` without changing dictionary or algorithm versions.
 
 ```bash
-npm run version:core -- 1.0.1
+npm run version:core -- 1.0.3
 ```
 
 ## dictionaryVersion
