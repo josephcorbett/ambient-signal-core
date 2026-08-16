@@ -1,0 +1,144 @@
+{
+  "name": "Ambient Signal English-US Dictionary",
+  "version": "1.0.0",
+  "generatedAt": "2026-08-16T19:53:38+00:00",
+  "dictionarySha256": "bbca6124b504ee25625d3f83f302ae7f2465a2b1b778f4adfcd1562749ad2975",
+  "finalEntryCount": 145708,
+  "orderingRule": "normalized_alphabetical",
+  "sources": [
+    {
+      "id": "scowl",
+      "name": "SCOWL / English Speller Database (ESDB)",
+      "url": "https://github.com/en-wl/wordlist",
+      "commit": "1e5b7d3a72f47a71da5d28686c1dd4b397178485",
+      "configuration": {
+        "region": "A",
+        "maxSize": 70,
+        "variantLevel": 1,
+        "deaccent": true,
+        "excludePoses": [
+          "abbr"
+        ],
+        "excludeCategories": true,
+        "excludeUsageNotes": [
+          "offensive-1",
+          "offensive-2"
+        ]
+      },
+      "license": "See sources/wordlist/Copyright (permissive; includes upstream notices)"
+    },
+    {
+      "id": "ssa-baby-names",
+      "name": "SSA Baby Names from Social Security Card Applications",
+      "url": "https://www.ssa.gov/oact/babynames/names.zip",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "selectionRules": [
+        {
+          "id": "lifetime_popularity",
+          "description": "Total SSA occurrences across all years and sexes is at least 4000",
+          "min_total_count": 4000
+        },
+        {
+          "id": "historical_breadth",
+          "description": "At least 14 distinct decades each with summed SSA occurrences of at least 25",
+          "min_decades": 14,
+          "min_count_per_decade": 25
+        },
+        {
+          "id": "vintage_popularity",
+          "description": "At least 5000 SSA occurrences between 1880 and 1949 inclusive",
+          "min_vintage_count": 5000,
+          "vintage_end_year": 1949
+        }
+      ]
+    },
+    {
+      "id": "census-2010-surnames",
+      "name": "US Census 2010 Frequently Occurring Surnames",
+      "url": "https://www2.census.gov/topics/genealogy/2010surnames/names.zip",
+      "license": "US Government work (public domain)",
+      "selectionRules": {
+        "topByRank": 5000
+      }
+    }
+  ],
+  "sourceVersions": {
+    "scowlCommit": "1e5b7d3a72f47a71da5d28686c1dd4b397178485",
+    "ssaNamesZipBytes": 7860026,
+    "censusNamesZipBytes": 12874389
+  },
+  "candidateCounts": {
+    "scowlRaw": 165992,
+    "englishAccepted": 140998,
+    "englishRejected": 23031,
+    "firstNameCandidates": 105966,
+    "firstNameAccepted": 5096,
+    "surnameCandidates": 162253,
+    "surnameAccepted": 5000
+  },
+  "rejectedCountsByReason": {
+    "single_letter": 52,
+    "possessive_or_apostrophe": 22125,
+    "acronym": 854
+  },
+  "firstNameSelection": {
+    "candidate_count": 105966,
+    "selected_count": 5096,
+    "rule_hits": {
+      "lifetime_popularity": 4898,
+      "historical_breadth": 1805,
+      "vintage_popularity": 1266
+    },
+    "min_total_selected": 876,
+    "max_total_unselected": 3999
+  },
+  "surnameSelection": {
+    "candidate_count": 162253,
+    "selected_count": 5000,
+    "skipped_as_offensive_slur": 2,
+    "lowest_rank": 5002,
+    "lowest_count": 7027
+  },
+  "offensiveSlurExclusionsFromNames": {
+    "source": "SCOWL usage notes offensive-1 and offensive-2",
+    "firstNameRejections": 0,
+    "surnameSkippedDuringSelection": 2
+  },
+  "duplicatesMerged": 5386,
+  "entriesByCategory": {
+    "first_name": 5096,
+    "surname": 5000,
+    "word": 140998
+  },
+  "multiCategoryEntryCount": 4618,
+  "englishWordFilters": {
+    "min_length": 2,
+    "pattern": "^[a-z]+$",
+    "exclude_uppercase_acronyms": true,
+    "exclude_apostrophes": true,
+    "exclude_contractions": true
+  },
+  "scowlConfiguration": {
+    "repository": "https://github.com/en-wl/wordlist",
+    "commit": "1e5b7d3a72f47a71da5d28686c1dd4b397178485",
+    "region": "A",
+    "max_size": 70,
+    "variant_level": 1,
+    "deaccent": true,
+    "exclude_poses": [
+      "abbr"
+    ],
+    "exclude_categories": true,
+    "exclude_usage_notes": [
+      "offensive-1",
+      "offensive-2"
+    ]
+  },
+  "reviewFiles": {
+    "randomSample": "review/random-sample.json",
+    "longestEntries": "review/longest-entries.json",
+    "rareWordCandidates": "review/rare-word-candidates.json",
+    "multiCategory": "review/multi-category.json",
+    "rejectedSample": "review/rejected-sample.json"
+  }
+}

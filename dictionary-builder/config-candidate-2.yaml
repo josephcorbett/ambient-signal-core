@@ -1,0 +1,69 @@
+dictionary:
+  name: Ambient Signal English-US Dictionary
+  version: "2.0.0-candidate"
+  candidate: v2
+
+scowl:
+  repository: https://github.com/en-wl/wordlist
+  commit: 1e5b7d3a72f47a71da5d28686c1dd4b397178485
+  region: A          # American English
+  max_size: 60       # ESDB default spell-check tier; excludes size 70+ broader spell-check vocabulary
+  variant_level: 1   # exclude archaic (@), uncommon (-), invalid (x) variants
+  deaccent: true
+  exclude_poses:
+    - abbr
+  exclude_categories: true   # --categories= (no Roman numerals / programmer slang)
+  exclude_usage_notes:
+    - offensive-1
+    - offensive-2
+
+english_word_filters:
+  min_length: 2
+  pattern: "^[a-z]+$"
+  exclude_uppercase_acronyms: true
+  exclude_apostrophes: true
+  exclude_contractions: true
+
+first_names:
+  source_url: https://www.ssa.gov/oact/babynames/names.zip
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  min_length: 2
+  pattern: "^[a-z]+$"
+  selection_rules:
+    - id: lifetime_popularity
+      description: Total SSA occurrences across all years and sexes is at least 4000
+      min_total_count: 4000
+    - id: historical_breadth
+      description: At least 14 distinct decades each with summed SSA occurrences of at least 25
+      min_decades: 14
+      min_count_per_decade: 25
+    - id: vintage_popularity
+      description: At least 5000 SSA occurrences between 1880 and 1949 inclusive
+      min_vintage_count: 5000
+      vintage_end_year: 1949
+
+surnames:
+  source_url: https://www2.census.gov/topics/genealogy/2010surnames/names.zip
+  csv_file: Names_2010Census.csv
+  count: 5000
+  min_length: 2
+  pattern: "^[a-z]+$"
+
+ordering:
+  rule: normalized_alphabetical
+  id_base: 0
+
+output:
+  dictionary: audit/candidate-2/rebuild/dictionary-candidate-2.json
+  report_json: audit/candidate-2/rebuild/build-report.json
+  report_md: audit/candidate-2/rebuild/build-report.md
+  review_dir: audit/candidate-2/rebuild/review
+
+review:
+  random_sample_seed: 20260816
+  random_sample_size: 2000
+  random_sample_categories:
+    - word
+  longest_entries_count: 200
+  rejected_sample_seed: 20260816
+  rejected_sample_size: 1000

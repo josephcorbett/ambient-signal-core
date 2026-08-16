@@ -1,0 +1,19 @@
+import {
+  loadVersionManifest,
+  printResults,
+  validateCanonicalDictionary,
+  validateRequiredFiles,
+  validateVersionManifest,
+} from "./checks.js";
+
+const results = [
+  ...validateVersionManifest(loadVersionManifest()),
+  ...validateRequiredFiles(),
+  ...validateCanonicalDictionary(),
+];
+
+const ok = printResults("Ambient Signal Core validation", results);
+if (!ok) {
+  process.exit(1);
+}
+console.log("Validation passed.");

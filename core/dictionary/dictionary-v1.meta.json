@@ -1,0 +1,19 @@
+{
+  "name": "Ambient Signal English-US Dictionary",
+  "dictionaryVersion": "1.0.0",
+  "entryCount": 93096,
+  "sha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+  "entriesSha256": "490b9bbfe1aeda56a890e88b991b151fa6c6f72c9299e50f038cd13f8cd4f8e2",
+  "algorithmVersion": "1.0.0",
+  "coreVersion": "1.0.0",
+  "orderingRule": "normalized_alphabetical",
+  "idBase": 0,
+  "provenance": {
+    "selectedFrom": "Candidate #2",
+    "candidateArtifact": "audit/candidate-2/dictionary-candidate-2.json",
+    "candidateSha256": "d6422b964291d6ac2d6b5e23f166b254f489b9001a2a5e9fb430f2fc1e5999f9",
+    "candidateVersionField": "2.0.0-candidate",
+    "canonicalization": "metadata.version updated from 2.0.0-candidate to 1.0.0; entries unchanged",
+    "scowlMaxSize": 60
+  }
+}

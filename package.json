@@ -1,0 +1,47 @@
+{
+  "name": "ambient-signal-core",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Public deterministic core for Ambient Signal: dictionary, selection algorithm, and validation.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "core/dictionary/dictionary-v1.json",
+    "core/dictionary/dictionary-v1.meta.json",
+    "core/version.json",
+    "core/vectors/test-vectors.json",
+    "dist",
+    "docs",
+    "licenses"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsx --test core/tests/select.test.ts core/tests/dictionary.test.ts core/tests/vectors.test.ts",
+    "validate": "tsx tools/validate.ts",
+    "dictionary:build": "python3 dictionary-builder/build_dictionary.py --config dictionary-builder/config.yaml",
+    "dictionary:verify": "tsx tools/verify-dictionary.ts",
+    "core:verify": "tsx tools/core-verify.ts",
+    "release:check": "tsx tools/release-check.ts",
+    "vectors:generate": "tsx tools/generate-vectors.ts",
+    "version:core": "tsx tools/version.ts core",
+    "version:dictionary": "tsx tools/version.ts dictionary",
+    "version:algorithm": "tsx tools/version.ts algorithm"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

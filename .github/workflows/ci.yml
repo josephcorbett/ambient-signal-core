@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    name: Test, validate, and release-check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Typecheck
+        run: npm run build
+      - name: Test
+        run: npm test
+      - name: Validate
+        run: npm run validate
+      - name: Verify dictionary
+        run: npm run dictionary:verify
+      - name: Verify core (includes test vectors)
+        run: npm run core:verify
+      - name: Release check
+        run: npm run release:check

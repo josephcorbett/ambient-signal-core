@@ -1,0 +1,129 @@
+{
+  "algorithmVersion": "1.0.0",
+  "dictionaryVersion": "1.0.0",
+  "dictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+  "domainSeparator": "ambient-signal-select-v1",
+  "vectors": [
+    {
+      "id": "empty",
+      "description": "Zero-length PCM byte string",
+      "pcmHex": "",
+      "pcmSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dictionaryVersion": "1.0.0",
+      "dictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+      "algorithmVersion": "1.0.0",
+      "dictionaryId": 43333,
+      "value": "janna",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rejectionCount": 0
+    },
+    {
+      "id": "all-zero-16",
+      "description": "16 zero bytes",
+      "pcmHex": "00000000000000000000000000000000",
+      "pcmSha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "dictionaryVersion": "1.0.0",
+      "dictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+      "algorithmVersion": "1.0.0",
+      "dictionaryId": 5811,
+      "value": "balance",
+      "hash": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "rejectionCount": 0
+    },
+    {
+      "id": "sequential-16",
+      "description": "Bytes 0x00 through 0x0F",
+      "pcmHex": "000102030405060708090a0b0c0d0e0f",
+      "pcmSha256": "be45cb2605bf36bebde684841a28f0fd43c69850a3dce5fedba69928ee3a8991",
+      "dictionaryVersion": "1.0.0",
+      "dictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+      "algorithmVersion": "1.0.0",
+      "dictionaryId": 89913,
+      "value": "vulvae",
+      "hash": "be45cb2605bf36bebde684841a28f0fd43c69850a3dce5fedba69928ee3a8991",
+      "rejectionCount": 0
+    },
+    {
+      "id": "ascii-label",
+      "description": "UTF-8 bytes of the ASCII string ambient-signal-test-vector-1",
+      "pcmHex": "616d6269656e742d7369676e616c2d746573742d766563746f722d31",
+      "pcmSha256": "b5487aabf5eb088bce769b32686548dbf502bf6b0292c0aadb5fcd5c1a6da387",
+      "dictionaryVersion": "1.0.0",
+      "dictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+      "algorithmVersion": "1.0.0",
+      "dictionaryId": 58903,
+      "value": "pantyhose",
+      "hash": "b5487aabf5eb088bce769b32686548dbf502bf6b0292c0aadb5fcd5c1a6da387",
+      "rejectionCount": 0
+    },
+    {
+      "id": "single-ff",
+      "description": "Single byte 0xFF",
+      "pcmHex": "ff",
+      "pcmSha256": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+      "dictionaryVersion": "1.0.0",
+      "dictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+      "algorithmVersion": "1.0.0",
+      "dictionaryId": 65361,
+      "value": "quadraphonic",
+      "hash": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+      "rejectionCount": 0
+    },
+    {
+      "id": "u8-affine-1024",
+      "description": "1024-byte deterministic pseudo-audio (unsigned 8-bit affine sequence)",
+      "generation": {
+        "type": "u8-affine",
+        "length": 1024,
+        "multiplier": 17,
+        "addend": 31,
+        "modulus": 256
+      },
+      "pcmSha256": "56449943d67692d1f639471a79675e5e501690a7f311c1848d407c44543b3082",
+      "dictionaryVersion": "1.0.0",
+      "dictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+      "algorithmVersion": "1.0.0",
+      "dictionaryId": 66922,
+      "value": "recentness",
+      "hash": "56449943d67692d1f639471a79675e5e501690a7f311c1848d407c44543b3082",
+      "rejectionCount": 0
+    },
+    {
+      "id": "pcm16le-2048",
+      "description": "2048 little-endian signed 16-bit PCM samples (4096 bytes) from an affine integer sequence",
+      "generation": {
+        "type": "pcm16le-affine",
+        "sampleCount": 2048,
+        "multiplier": 251,
+        "addend": 1021
+      },
+      "pcmSha256": "988fbe9fab3b10bb9f332b31989bf79320f6993ef79cebbd556ed7618bc00867",
+      "dictionaryVersion": "1.0.0",
+      "dictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+      "algorithmVersion": "1.0.0",
+      "dictionaryId": 70079,
+      "value": "rifleman",
+      "hash": "988fbe9fab3b10bb9f332b31989bf79320f6993ef79cebbd556ed7618bc00867",
+      "rejectionCount": 0
+    },
+    {
+      "id": "all-zero-4096",
+      "description": "4096 zero bytes",
+      "generation": {
+        "type": "u8-affine",
+        "length": 4096,
+        "multiplier": 0,
+        "addend": 0,
+        "modulus": 256
+      },
+      "pcmSha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+      "dictionaryVersion": "1.0.0",
+      "dictionarySha256": "51e17bfed6c5b5db868554fc7e9cb9f668a75d9390309af93d3bc433172eabb4",
+      "algorithmVersion": "1.0.0",
+      "dictionaryId": 33103,
+      "value": "gaiman",
+      "hash": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+      "rejectionCount": 0
+    }
+  ]
+}

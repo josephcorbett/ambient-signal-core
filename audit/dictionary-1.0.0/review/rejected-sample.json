@@ -1,0 +1,5002 @@
+[
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "AB"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "AFB"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "AFDC"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "ANZUS"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "ARC"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "CATV"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "COD"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "COLA"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "CT"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "DP"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "ENE"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "ET"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "FWD"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "FYI"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "HRH"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "HTML"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "IV"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "KC"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "KIA"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "KS"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "LPG"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "NYSE"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "OJ"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "PBS"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "PC"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "PDT"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "PFC"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "RBI"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "RN"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "SAM"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "SSA"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "TUI"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "UPI"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "USN"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "USS"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "VDT"
+  },
+  {
+    "reason": "acronym",
+    "source": "english",
+    "value": "WATS"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ACLU's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Abdul's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Accenture's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Achaean's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Adar's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Adhara's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Afghan's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Afghanistan's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ahab's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Alex's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Alexandra's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Altman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Alton's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Alvin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Amparo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Amtrak's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Andalusia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Andaman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Andorran's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Andre's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Angeles's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Angelia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Angelita's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Angkor's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Antananarivo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Antwerp's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Arafat's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Argonne's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Arnulfo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ascella's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ashikaga's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ashkenazim's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Asian's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "AstraZeneca's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Austrian's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Autumn's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Averroes's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ayrshire's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "BASIC's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "BTU's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bacon's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bailey's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bakelite's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bakunin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bangalore's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bangui's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Banjarmasin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Banjul's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Barcelona's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Barnett's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Beard's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Becker's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Beirut's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Belau's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bellatrix's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bender's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Beninese's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Benjamin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bennie's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bergen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bernini's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Biddle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Biden's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Blackfoot's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Boeing's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bonhoeffer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bonner's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Booth's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Born's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Boston's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Brad's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bridalveil's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Brinkley's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bronson's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Brunhilde's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Brynner's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bulgari's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bundesbank's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Burl's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Burlington's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Burundi's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Burundian's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Bushnell's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Butterfingers's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cajun's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cali's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Canaries's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Candice's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Capablanca's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Carlsbad's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Carly's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Carrillo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Casals's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Casandra's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cassius's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Caxton's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cepheid's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Charlie's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Chase's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Chasity's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Chaucer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Chechen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Chernenko's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Chernomyrdin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Chesterton's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cheyenne's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Chianti's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Christmas's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Chrystal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cincinnati's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Claiborne's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Claudette's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Clementine's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cliburn's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Coffey's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Collier's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Collins's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Comanche's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Comintern's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Conan's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cornwallis's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Corvette's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Courtney's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Craig's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Crick's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cronin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cruikshank's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Cybele's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Dakar's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Damon's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Davis's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Davy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Debussy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Delhi's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Delicious's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Dermot's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Diann's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Django's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Durex's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ed's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Edinburgh's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Egyptologist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Eiffel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Eisenhower's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Eliseo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Elnath's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ErvIn's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Essequibo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Eugenio's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Eva's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Evelyn's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Evita's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "FHA's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Felicia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Felicity's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Felix's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Fillmore's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Foosball's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Fosse's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Francophile's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Frankel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Frankfurter's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Frederic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Fredrick's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Frenchman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Fresnel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Freud's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Fujian's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Fujiwara's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "GAO's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gaea's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Galatea's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gap's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Garrison's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gelbvieh's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Genevieve's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gerry's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gibson's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gide's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gina's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gleason's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Glenn's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gloucester's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Golda's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gondwanaland's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gordimer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Greek's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Grendel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Guangzhou's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Guarani's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Guinness's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Gulfport's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hamill's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hammerstein's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hans's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Harriett's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Harrington's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hawking's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hay's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Haywood's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hayworth's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Head's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Heidi's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Heisenberg's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Helsinki's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Helvetius's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hephaestus's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Herbert's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hesperia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hieronymus's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hobart's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Holcomb's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hollerith's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Holocaust's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Horacio's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Howe's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Howells's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hyperion's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Hyundai's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "I'd"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "IKEA's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "IQ's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "IRA's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ISO's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Iberia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ibo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Iliad's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ingram's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Iqaluit's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Iqbal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Irene's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Irishmen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Islam's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jacksonian's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jacksonville's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jacobite's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jacques's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jamaica's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Janelle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jason's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jasper's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jayne's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jennifer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jensen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jerome's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jersey's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jivaro's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Jodie's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Joy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Judah's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Juliet's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Kailua's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Kari's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Katharine's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Keogh's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Keven's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Khoikhoi's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Kirk's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Kisangani's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Koufax's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Kringle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Kristie's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Kristopher's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lamborghini's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Langland's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lars's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lawrence's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Leeds's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lenard's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Leonardo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Leopoldo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lichtenstein's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Liege's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Limburger's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Limpopo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lindy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lionel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lipizzaner's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Listerine's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lithuania's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lohengrin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lois's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Lonnie's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Madeira's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mahayana's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mansfield's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Manteca's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Manuel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Maori's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Marco's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Margie's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Maribel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Masefield's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Masters's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mathew's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "May's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Maytag's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "McAdam's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Melchior's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mencken's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mercado's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mercia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Merthiolate's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Metallica's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Michele's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Micky's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Milquetoast's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mitty's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mobutu's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Monera's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Montreal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "More's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Morgan's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Morison's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mosaic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mulder's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Murray's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Muskogee's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Mussolini's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "N'Djamena"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "NLP's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "NSF's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Namibia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Nasser's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Natchez's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Nathans's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Nepali's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Nestle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Newburgh's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Nigeria's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Norton's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Novartis's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Nuremberg's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Obadiah's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Oedipal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ogilvy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Olive's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Olympia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Oriental's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Oxonian's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ozymandias's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "POW's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "PTA's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pampers's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pansy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pantheon's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Paracelsus's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Paramount's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Parisian's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Parnassus's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Parnell's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Parr's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pat's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Patton's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pegasus's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pepsi's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Perelman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pershing's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Persia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Phekda's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pickering's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pierce's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pippin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pizarro's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Plath's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Pocatello's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Poiret's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Poland's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Polaroid's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Polo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Poona's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Potsdam's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Prada's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Prentice's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Prokofiev's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Prussia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ptolemy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Puget's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Qantas's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Quaker's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rama's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rand's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Redshift's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Reformation's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Renee's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rex's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Reynaldo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rivas's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rivers's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Roche's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rodriguez's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rogers's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Roseann's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rostand's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rothko's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rothschild's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Royce's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rumpelstiltskin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rushmore's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Rwandan's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "SSS's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Saginaw's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sakha's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Samoset's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Santana's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sargent's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Satanism's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Schelling's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Schiaparelli's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Schrieffer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Schroeder's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Schweitzer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Schweppes's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Scotsman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Scotswomen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sean's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Selznick's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Seurat's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Seymour's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Shakespeare's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Shepherd's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sheraton's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sicily's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sigmund's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sinhalese's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sivan's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Slovenian's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sparks's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Stanley's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Stefan's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Stephenson's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Stetson's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Stevenson's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Stoppard's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Streisand's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sudoku's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Sunbeam's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Susan's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Susanne's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Szymborska's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Tadzhik's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Tagore's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Target's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Technicolor's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Tell's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Temecula's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Thea's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Theodosius's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Theron's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Thomistic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Tia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ticonderoga's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "TikTok's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Timmy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Timurid's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Titian's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Toby's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Tokay's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Trinidad's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Trippe's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Trump's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Tucson's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Tunis's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Twinkies's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "UCLA's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Unitarianism's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Urumqi's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Valdez's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Valhalla's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Verlaine's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Vilyui's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Vishnu's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Walesa's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Walt's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Wenatchee's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Wesley's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Weyden's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Whitaker's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Wilda's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Wilmington's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Windhoek's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Witwatersrand's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Wrangell's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Wycliffe's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Xenophon's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ximenes's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Yankee's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Ypres's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Zamora's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Zaporozhye's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Zapotec's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Zedong's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "Zoe's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "abalone's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "aboriginal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "academic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "account's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "accountant's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ado's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "airlock's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "anchormen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "anorexia's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "antineutrino's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "apiarist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "architecture's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "aristocracy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "arrow's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "assayer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "asylum's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "atavist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "athlete's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "atrium's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "attendance's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "avenue's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "award's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "babbler's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "babysitter's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "backbiter's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "backup's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ballroom's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "baptistery's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "baronage's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bay's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "beadle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "belle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "billboard's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "biofuel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "biophysicist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "birth's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "blacksmith's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "blasphemer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "blaster's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "blood's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bluffer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "boatmen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bobbysoxer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bolt's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bondmen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bookie's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "boulder's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bourgeois's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "brushwood's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "buckskin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bud's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "buffoon's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bulimic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "bullet's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "caboodle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "calcium's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "camper's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "campus's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cannibal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "captive's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "car's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "careerist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "caroler's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cataleptic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "category's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cave's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cedar's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "celebrator's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "certificate's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "char's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "chevalier's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "chromosome's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cirri's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "citation's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "classicist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "clergy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "clinician's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cloth's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "coal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cocksucker's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cog's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "colonialism's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "colony's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "combatant's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "concessionaire's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "confederation's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "confidante's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "confrere's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "conglomeration's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "conservatory's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "conspiracy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "consumer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "consumptive's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "conveyor's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "copperhead's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "copse's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "corporation's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "counterculture's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "countertenor's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "course's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "courthouse's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cow's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cowpoke's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "coxcomb's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cozy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "crack's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "crater's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "creditor's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "crew's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "crib's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "criticism's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cross's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "crossover's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cryptographer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "crystal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cuckoo's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cultist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "cyanobacteria's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "dace's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "dance's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "dash's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "date's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "daydreamer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "debutante's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "deceiver's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "declension's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "defense's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "delegation's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "detail's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "diamond's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "dictionary's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "diocese's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "dissimulator's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "diviner's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "driveler's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "drunk's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "duckling's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "dunce's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "dynamite's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "embroiderer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "empiricist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "endorser's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "enthusiast's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "entrepreneur's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "epic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "epicure's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "escallop's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "escapist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ethnic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "etymologist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "evangelicalism's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "examiner's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "excursionist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "expedition's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "experiment's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "exporter's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "factory's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "fairy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "fanatic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "fashion's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "fathead's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ferret's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ferrymen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "fiancee's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "filer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "filter's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "firebrand's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "flat's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "flood's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "flunky's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "fogy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "folk's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "forbear's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "foreleg's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "foremen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "forester's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "freshmen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "frump's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "fundamentalist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "fusilier's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "gander's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "genealogy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "general's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "gerbil's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "gig's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "giraffe's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "glob's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "goggle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "golfer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "gourmet's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "governance's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "grade's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "grandchildren's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "greenback's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "grind's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "grosbeak's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "grouch's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "grumbler's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "guerrilla's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "gunsmith's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "handicapper's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "handymen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "hardware's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "harm's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "harridan's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "headsman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "heiress's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "hike's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "hillbilly's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "hoof's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "hopeful's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "hostess's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "iceberg's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ideologue's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "idol's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "idolater's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "image's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "immortal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "interviewee's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "inverter's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ion's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ivy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "jar's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "jihad's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "job's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "jobber's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "jockey's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "josh's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "journal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "jury's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "killdeer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "kinfolk's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "kite's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "lamp's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "landmark's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "lead's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "lech's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "legation's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "legion's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "legionnaire's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "lessee's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "limestone's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "linebacker's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "liver's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "lowland's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "lutenist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "macaroni's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "maid's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "maidservant's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mall's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mandrill's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mantle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "manufacturer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "marine's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "marketer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "martin's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "matador's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "meadowlark's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mealybug's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "meeting's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "megalomaniac's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "megapixel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mercury's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mercy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "microorganism's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "millionaire's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "milt's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mimicker's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "miso's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "missus's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mixer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mongoloid's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "moor's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "morning's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "motorman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "muckraker's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mufti's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mug's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "muleteer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "museum's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "mythologist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "neoconservative's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "noblewomen's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "novitiate's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "occult's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ocean's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "officiant's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "operation's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "orator's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "organ's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "osteopath's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ostrich's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "oughtn't"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "oval's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "paleographer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "papist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "paraplegic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "parish's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "party's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "passport's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pasture's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "path's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pathologist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pathology's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "patsy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "peacemaker's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "peacock's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "peanut's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "peculator's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "perjurer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "petition's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "philanthropist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "photon's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pigeon's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pillow's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pirate's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pitcher's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "planter's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pointillist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "poison's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "poll's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "poltroon's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pontiff's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "populist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "potato's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "power's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "preserver's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "presidium's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pride's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "probe's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "prodigy's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "prof's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "profession's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "progeny's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "property's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "proprietress's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "protectionist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "psychotic's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "puddle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pugilist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pullet's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pump's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "punster's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pup's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "pushover's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "quadruplet's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "rabbit's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "racer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "raft's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "rake's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ram's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "rash's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "razorback's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "realist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "recycling's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "reel's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "religious's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "reliquary's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "renegade's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "repression's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "retiree's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "retreat's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "revolution's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "rig's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "rodent's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "rookie's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ruble's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "runway's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "saboteur's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "sachem's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "saleswoman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "scaffold's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "scenarist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "scientist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "screenwriter's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "secession's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "section's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "secularism's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "seminar's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "shaft's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "sham's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "sheep's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "shipowner's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "shouldn't"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "shuttle's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "sibling's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "sign's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "signor's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "skater's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "skillet's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "skydiver's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "skylight's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "slaughter's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "sleepyhead's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "smelt's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "smoking's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "snapper's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "snowboarder's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "snowflake's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "snowman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "solution's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "songbird's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "songster's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "souse's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "spinner's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "splicer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "sportscaster's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "sprite's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "squaw's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "stairway's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "stampede's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "stanza's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "strangler's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "strategist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "strip's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "subsidizer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "subspecies's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "suffragist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "superstar's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "suppliant's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "surge's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "swami's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "swift's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "synthesizer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "tango's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "target's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "technocrat's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "technologist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "telemarketer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "temp's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "tenor's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "territorial's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "thief's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "tipster's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "tortoise's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "tout's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "towhead's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "trainer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "trawl's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "tribunal's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "trick's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "twosome's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "undergraduate's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "unemployed's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "usherette's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "vanity's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "vegetable's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "vendor's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "ventriloquist's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "vicegerent's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "villa's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "villager's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "viscount's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "viscountess's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "volume's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "watchdog's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "welder's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "what's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "whitetail's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "who've"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "wildcard's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "wiseacre's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "wizard's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "wonder's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "wooer's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "wrangler's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "wreck's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "yardman's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "yesteryear's"
+  },
+  {
+    "reason": "possessive_or_apostrophe",
+    "source": "english",
+    "value": "yoke's"
+  }
+]

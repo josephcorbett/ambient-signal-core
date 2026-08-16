@@ -1,0 +1,29 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.pyc
+.Python
+.env
+.env.*
+*.pem
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Downloaded source archives and SCOWL checkout (cloned/built locally)
+sources/ssa/
+sources/census/
+sources/wordlist/
+sources/wordlist
+sources/ssa
+sources/census
+
+# Local Python env
+.venv/
